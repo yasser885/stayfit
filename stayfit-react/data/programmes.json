@@ -1,0 +1,2032 @@
+[
+  {
+    "slug": "perte",
+    "image": "programme-perte.jpg",
+    "categorie": "Cardio",
+    "titre": "Perte de poids",
+    "accroche": "Bouger plus, brûler plus, sans t'épuiser. Un plan de 8 semaines pour perdre du poids durablement.",
+    "infos": [
+      {
+        "label": "Durée",
+        "valeur": "8 semaines"
+      },
+      {
+        "label": "Niveau",
+        "valeur": "Débutant"
+      },
+      {
+        "label": "Séances",
+        "valeur": "4 par semaine"
+      },
+      {
+        "label": "Par séance",
+        "valeur": "45 min"
+      }
+    ],
+    "pourQui": {
+      "texte": "Tu veux perdre du poids, tu bouges peu en ce moment et tu as besoin d'un cadre simple pour t'y remettre. Aucun matériel n'est obligatoire : une paire de baskets et un tapis suffisent.",
+      "objectifs": [
+        "Perdre entre 4 et 8 kilos en deux mois",
+        "Courir 30 minutes sans t'arrêter",
+        "Prendre l'habitude de bouger 4 fois par semaine"
+      ],
+      "coach": "Sarah Benali"
+    },
+    "semaine": [
+      {
+        "jour": "Lundi",
+        "seance": "Course et marche en alternance",
+        "duree": "40 min",
+        "id": "s1"
+      },
+      {
+        "jour": "Mardi",
+        "seance": "Circuit brûle-graisse",
+        "duree": "45 min",
+        "id": "s2"
+      },
+      {
+        "jour": "Mercredi",
+        "seance": "Marche active 30 min",
+        "repos": true
+      },
+      {
+        "jour": "Jeudi",
+        "seance": "Endurance vélo ou rameur",
+        "duree": "40 min",
+        "id": "s3"
+      },
+      {
+        "jour": "Vendredi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Samedi",
+        "seance": "Circuit complet du corps",
+        "duree": "45 min",
+        "id": "s4"
+      },
+      {
+        "jour": "Dimanche",
+        "seance": "Repos",
+        "repos": true
+      }
+    ],
+    "seances": [
+      {
+        "id": "s1",
+        "jour": "Lundi, 40 min",
+        "titre": "Course et marche en alternance",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "8 minutes de marche rapide, puis des cercles de chevilles, de genoux et de hanches."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Course lente puis marche",
+                "8 tours",
+                "2 min de course + 1 min de marche",
+                "Aucun"
+              ],
+              [
+                "Planche sur les avant-bras",
+                "3",
+                "30 secondes",
+                "30 s"
+              ],
+              [
+                "Planche sur le côté",
+                "3 par côté",
+                "20 secondes",
+                "30 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Alterner course et marche te permet de courir longtemps sans être à bout de souffle. Ton cœur s'habitue à l'effort petit à petit, et c'est ce qui fait fondre les graisses."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "5 minutes de marche, puis étirement des mollets et des cuisses, 30 secondes chacun."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "jour": "Mardi, 45 min",
+        "titre": "Circuit brûle-graisse",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de montées de genoux et de talons-fesses sur place, puis 10 squats lents."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squats",
+                "4",
+                "15",
+                "Enchaîner"
+              ],
+              [
+                "Pompes sur les genoux",
+                "4",
+                "10",
+                "Enchaîner"
+              ],
+              [
+                "Fentes alternées",
+                "4",
+                "12 par jambe",
+                "Enchaîner"
+              ],
+              [
+                "Mountain climbers",
+                "4",
+                "30 secondes",
+                "Enchaîner"
+              ],
+              [
+                "Jumping jacks",
+                "4",
+                "40 secondes",
+                "1 min 30 après le tour"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Enchaîner les exercices sans pause garde ton cœur haut pendant toute la séance. Tu travailles tout le corps et tu brûles beaucoup de calories en peu de temps."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Respiration lente au sol pendant 2 minutes, puis étirement du dos et des épaules."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "jour": "Jeudi, 40 min",
+        "titre": "Endurance vélo ou rameur",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes à allure très tranquille sur la machine."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Vélo ou rameur, allure confortable",
+                "1",
+                "25 minutes",
+                "Aucun"
+              ],
+              [
+                "Accélérations",
+                "5",
+                "30 secondes rapides",
+                "1 min lente"
+              ],
+              [
+                "Crunchs",
+                "3",
+                "15",
+                "30 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Une séance plus longue et plus calme, où tu dois pouvoir parler en pédalant. C'est l'allure idéale pour utiliser les graisses comme carburant."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "3 minutes très lentes sur la machine, puis étirement des cuisses et des fessiers."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "jour": "Samedi, 45 min",
+        "titre": "Circuit complet du corps",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de corde à sauter imaginaire et de rotations de bras."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squats sautés",
+                "4",
+                "12",
+                "Enchaîner"
+              ],
+              [
+                "Pompes",
+                "4",
+                "8 à 12",
+                "Enchaîner"
+              ],
+              [
+                "Pont fessier",
+                "4",
+                "15",
+                "Enchaîner"
+              ],
+              [
+                "Burpees",
+                "4",
+                "8",
+                "Enchaîner"
+              ],
+              [
+                "Planche",
+                "4",
+                "40 secondes",
+                "1 min 30 après le tour"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "La séance la plus intense de la semaine. Elle renforce tes muscles, qui consomment plus d'énergie même au repos."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "5 minutes d'étirements complets, du cou jusqu'aux chevilles."
+          }
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "titre": "Semaines 1 et 2",
+        "texte": "Tu découvres les séances. Va à ton rythme, l'objectif est de toutes les terminer."
+      },
+      {
+        "titre": "Semaines 3 à 5",
+        "texte": "Les blocs de course passent à 3 minutes et les circuits gagnent un tour."
+      },
+      {
+        "titre": "Semaines 6 à 8",
+        "texte": "Tu cours 30 minutes d'affilée et tu réduis les temps de repos."
+      }
+    ],
+    "conseilsTitre": "Les conseils de Sarah",
+    "conseils": [
+      "Bois au moins 1,5 litre d'eau par jour, plus les jours de séance.",
+      "Pèse-toi une fois par semaine seulement, le même jour, le matin.",
+      "Si tu rates une séance, reprends simplement à la suivante.",
+      "Dors au moins 7 heures : la récupération fait aussi maigrir."
+    ],
+    "faq": [
+      {
+        "question": "Je n'ai jamais couru, est-ce que c'est pour moi ?",
+        "reponse": "Oui. Le programme commence par de la marche et de très courtes périodes de course."
+      },
+      {
+        "question": "Dois-je faire un régime en même temps ?",
+        "reponse": "Non. Tu reçois des conseils alimentaires simples, sans régime strict."
+      },
+      {
+        "question": "Et si j'ai mal quelque part ?",
+        "reponse": "Arrête l'exercice et préviens ton coach. En cas de douleur qui dure, consulte un médecin."
+      }
+    ],
+    "autres": [
+      "hiit",
+      "muscle",
+      "maison"
+    ],
+    "meta": "Cardio, 8 semaines",
+    "filtre": "cardio",
+    "resume": "Bouger plus, brûler plus, sans t'épuiser. Un plan de 8 semaines pour perdre du poids durablement."
+  },
+  {
+    "slug": "hiit",
+    "image": "programme-hiit.jpg",
+    "categorie": "Cardio",
+    "titre": "HIIT express",
+    "accroche": "Vingt minutes, zéro matériel, transpiration garantie. Le programme pour ceux qui n'ont pas le temps.",
+    "infos": [
+      {
+        "label": "Durée",
+        "valeur": "4 semaines"
+      },
+      {
+        "label": "Niveau",
+        "valeur": "Intermédiaire"
+      },
+      {
+        "label": "Séances",
+        "valeur": "5 par semaine"
+      },
+      {
+        "label": "Par séance",
+        "valeur": "20 min"
+      }
+    ],
+    "pourQui": {
+      "texte": "Tu as déjà une base sportive mais très peu de temps. Tu veux des séances courtes et intenses à faire chez toi, n'importe quand.",
+      "objectifs": [
+        "Améliorer ton cardio en quatre semaines",
+        "Gagner en explosivité et en vitesse",
+        "Tenir 5 séances par semaine sans matériel"
+      ],
+      "coach": "Sarah Benali"
+    },
+    "semaine": [
+      {
+        "jour": "Lundi",
+        "seance": "HIIT haut du corps",
+        "duree": "20 min",
+        "id": "s1"
+      },
+      {
+        "jour": "Mardi",
+        "seance": "HIIT jambes",
+        "duree": "20 min",
+        "id": "s2"
+      },
+      {
+        "jour": "Mercredi",
+        "seance": "HIIT complet",
+        "duree": "20 min",
+        "id": "s3"
+      },
+      {
+        "jour": "Jeudi",
+        "seance": "Étirements 15 min",
+        "repos": true
+      },
+      {
+        "jour": "Vendredi",
+        "seance": "HIIT gainage",
+        "duree": "20 min",
+        "id": "s4"
+      },
+      {
+        "jour": "Samedi",
+        "seance": "Le défi de la semaine",
+        "duree": "20 min",
+        "id": "s5"
+      },
+      {
+        "jour": "Dimanche",
+        "seance": "Repos",
+        "repos": true
+      }
+    ],
+    "seances": [
+      {
+        "id": "s1",
+        "jour": "Lundi, 20 min",
+        "titre": "HIIT haut du corps",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "3 minutes de rotations de bras et de pompes contre un mur."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Pompes",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ],
+              [
+                "Pompes en diamant",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ],
+              [
+                "Planche avec touche d'épaule",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Le format 40 secondes d'effort et 20 secondes de repos pousse ton cœur très haut, puis le laisse à peine redescendre. C'est ce qui rend le HIIT si efficace."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des pectoraux contre un mur et des triceps, 30 secondes chacun."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "jour": "Mardi, 20 min",
+        "titre": "HIIT jambes",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "3 minutes de squats lents et de fentes sans saut."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squats sautés",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ],
+              [
+                "Fentes sautées",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ],
+              [
+                "Chaise contre le mur",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Les jambes sont les plus gros muscles du corps. Les faire travailler fort fait grimper ta dépense d'énergie."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des cuisses debout et des mollets contre un mur."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "jour": "Mercredi, 20 min",
+        "titre": "HIIT complet",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "3 minutes de jumping jacks doux et de montées de genoux."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Burpees",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ],
+              [
+                "Mountain climbers",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ],
+              [
+                "Montées de genoux rapides",
+                "4 tours",
+                "40 s d'effort",
+                "20 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Trois exercices qui sollicitent tout le corps en même temps. C'est la séance la plus dure de la semaine."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "2 minutes de marche sur place, puis respiration profonde."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "jour": "Vendredi, 20 min",
+        "titre": "HIIT gainage",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "3 minutes de mobilité du bassin et du dos."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Planche",
+                "4 tours",
+                "40 s",
+                "20 s"
+              ],
+              [
+                "Planche latérale",
+                "4 tours",
+                "20 s par côté",
+                "20 s"
+              ],
+              [
+                "Crunchs vélo",
+                "4 tours",
+                "40 s",
+                "20 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Un ventre solide protège ton dos et rend tous tes autres mouvements plus efficaces."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Posture de l'enfant pendant 1 minute, puis torsion allongée de chaque côté."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "jour": "Samedi, 20 min",
+        "titre": "Le défi de la semaine",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de mouvements variés à faible intensité."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Burpees",
+                "1",
+                "Le maximum en 3 minutes",
+                "2 min"
+              ],
+              [
+                "Squats",
+                "1",
+                "Le maximum en 3 minutes",
+                "2 min"
+              ],
+              [
+                "Pompes",
+                "1",
+                "Le maximum en 3 minutes",
+                "Fin"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Note ton score chaque samedi. En comparant d'une semaine à l'autre, tu vois tes progrès noir sur blanc."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "5 minutes d'étirements complets."
+          }
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "titre": "Semaine 1",
+        "texte": "Format 30 s d'effort et 30 s de repos, le temps de prendre tes repères."
+      },
+      {
+        "titre": "Semaines 2 et 3",
+        "texte": "Passage au format 40 s et 20 s, avec 4 tours par exercice."
+      },
+      {
+        "titre": "Semaine 4",
+        "texte": "Format 45 s et 15 s : tu termines au maximum de ta forme."
+      }
+    ],
+    "conseilsTitre": "Les conseils de Sarah",
+    "conseils": [
+      "Fais tes séances au moins 2 heures après un repas.",
+      "Pose ton téléphone avec le minuteur bien en vue.",
+      "Mieux vaut un mouvement propre qu'un mouvement rapide.",
+      "Garde une serviette et de l'eau à portée de main."
+    ],
+    "faq": [
+      {
+        "question": "Mes voisins vont-ils m'entendre sauter ?",
+        "reponse": "Chaque exercice sauté a une version sans saut, aussi efficace."
+      },
+      {
+        "question": "Puis-je faire deux séances le même jour ?",
+        "reponse": "Non, ton corps a besoin de récupérer entre deux séances intenses."
+      },
+      {
+        "question": "Je n'arrive pas à finir les 40 secondes.",
+        "reponse": "C'est normal au début. Ralentis, mais ne t'arrête pas."
+      }
+    ],
+    "autres": [
+      "perte",
+      "muscle",
+      "maison"
+    ],
+    "meta": "Cardio, 4 semaines",
+    "filtre": "cardio",
+    "resume": "Vingt minutes, zéro matériel, transpiration garantie. Le programme pour ceux qui n'ont pas le temps."
+  },
+  {
+    "slug": "muscle",
+    "image": "programme-muscle.jpg",
+    "categorie": "Musculation",
+    "titre": "Prise de muscle",
+    "accroche": "Douze semaines en salle pour gagner en force et en volume, avec une technique propre.",
+    "infos": [
+      {
+        "label": "Durée",
+        "valeur": "12 semaines"
+      },
+      {
+        "label": "Niveau",
+        "valeur": "Intermédiaire"
+      },
+      {
+        "label": "Séances",
+        "valeur": "4 par semaine"
+      },
+      {
+        "label": "Par séance",
+        "valeur": "60 min"
+      }
+    ],
+    "pourQui": {
+      "texte": "Tu as accès à une salle de sport et tu connais déjà les mouvements de base. Tu veux un plan structuré pour enfin voir des résultats.",
+      "objectifs": [
+        "Gagner en masse musculaire",
+        "Augmenter tes charges sur les exercices de base",
+        "Maîtriser une technique propre et sûre"
+      ],
+      "coach": "Karim Idrissi"
+    },
+    "semaine": [
+      {
+        "jour": "Lundi",
+        "seance": "Pectoraux et triceps",
+        "duree": "60 min",
+        "id": "s1"
+      },
+      {
+        "jour": "Mardi",
+        "seance": "Dos et biceps",
+        "duree": "60 min",
+        "id": "s2"
+      },
+      {
+        "jour": "Mercredi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Jeudi",
+        "seance": "Jambes et fessiers",
+        "duree": "60 min",
+        "id": "s3"
+      },
+      {
+        "jour": "Vendredi",
+        "seance": "Épaules et abdominaux",
+        "duree": "55 min",
+        "id": "s4"
+      },
+      {
+        "jour": "Samedi",
+        "seance": "Cardio léger 20 min",
+        "repos": true
+      },
+      {
+        "jour": "Dimanche",
+        "seance": "Repos",
+        "repos": true
+      }
+    ],
+    "seances": [
+      {
+        "id": "s1",
+        "jour": "Lundi, 60 min",
+        "titre": "Pectoraux et triceps",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de rameur, puis 2 séries légères de développé couché."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Développé couché",
+                "4",
+                "8 à 10",
+                "2 min"
+              ],
+              [
+                "Développé incliné haltères",
+                "3",
+                "10 à 12",
+                "1 min 30"
+              ],
+              [
+                "Écarté à la poulie",
+                "3",
+                "12 à 15",
+                "1 min"
+              ],
+              [
+                "Dips",
+                "3",
+                "8 à 12",
+                "1 min 30"
+              ],
+              [
+                "Extension triceps à la poulie",
+                "3",
+                "12",
+                "1 min"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "On commence par l'exercice le plus lourd, quand tu es en pleine forme, puis on isole les muscles avec des charges plus légères."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des pectoraux dans un cadre de porte, 30 secondes de chaque côté."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "jour": "Mardi, 60 min",
+        "titre": "Dos et biceps",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de vélo, puis tractions assistées légères."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Tractions",
+                "4",
+                "6 à 10",
+                "2 min"
+              ],
+              [
+                "Rowing barre",
+                "4",
+                "8 à 10",
+                "2 min"
+              ],
+              [
+                "Tirage vertical",
+                "3",
+                "10 à 12",
+                "1 min 30"
+              ],
+              [
+                "Curl barre",
+                "3",
+                "10",
+                "1 min"
+              ],
+              [
+                "Curl marteau",
+                "3",
+                "12",
+                "1 min"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Un dos fort équilibre ta posture et protège tes épaules. Les biceps profitent déjà des tirages, on les finit en isolation."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Suspension à la barre pendant 20 secondes, puis étirement des avant-bras."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "jour": "Jeudi, 60 min",
+        "titre": "Jambes et fessiers",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de vélo, puis squats au poids du corps."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squat barre",
+                "4",
+                "8",
+                "2 min 30"
+              ],
+              [
+                "Soulevé de terre jambes tendues",
+                "3",
+                "10",
+                "2 min"
+              ],
+              [
+                "Presse à cuisses",
+                "3",
+                "12",
+                "1 min 30"
+              ],
+              [
+                "Fentes marchées",
+                "3",
+                "10 par jambe",
+                "1 min 30"
+              ],
+              [
+                "Mollets debout",
+                "4",
+                "15",
+                "1 min"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "La séance la plus exigeante de la semaine. Travailler les jambes lourdement stimule la croissance musculaire de tout le corps."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des quadriceps, des ischio-jambiers et des fessiers, 30 secondes chacun."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "jour": "Vendredi, 55 min",
+        "titre": "Épaules et abdominaux",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "Rotations d'épaules avec élastique pendant 5 minutes."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Développé militaire",
+                "4",
+                "8 à 10",
+                "2 min"
+              ],
+              [
+                "Élévations latérales",
+                "4",
+                "12 à 15",
+                "1 min"
+              ],
+              [
+                "Oiseau haltères",
+                "3",
+                "15",
+                "1 min"
+              ],
+              [
+                "Relevés de jambes suspendu",
+                "3",
+                "12",
+                "1 min"
+              ],
+              [
+                "Planche",
+                "3",
+                "45 secondes",
+                "45 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Des épaules larges donnent une silhouette en V. Les abdominaux stabilisent ton corps sur toutes les autres charges lourdes."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des épaules bras croisé devant la poitrine."
+          }
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "titre": "Semaines 1 à 4",
+        "texte": "Tu apprends les mouvements avec des charges modérées et tu notes tout dans ton carnet."
+      },
+      {
+        "titre": "Semaines 5 à 8",
+        "texte": "Tu ajoutes un peu de charge dès que tu réussis toutes les répétitions."
+      },
+      {
+        "titre": "Semaines 9 à 12",
+        "texte": "Séries plus lourdes avec moins de répétitions pour gagner en force."
+      }
+    ],
+    "conseilsTitre": "Les conseils de Karim",
+    "conseils": [
+      "Mange une source de protéines à chaque repas.",
+      "Note tes charges : on ne progresse bien que ce qu'on mesure.",
+      "Ne sacrifie jamais la technique pour soulever plus lourd.",
+      "Garde au moins un jour de repos complet par semaine."
+    ],
+    "faq": [
+      {
+        "question": "Combien de temps avant de voir des résultats ?",
+        "reponse": "Les premiers changements se voient en général après 4 à 6 semaines."
+      },
+      {
+        "question": "Dois-je prendre des compléments ?",
+        "reponse": "Non, une alimentation variée et suffisante en protéines suffit."
+      },
+      {
+        "question": "Je ne sais pas faire une traction.",
+        "reponse": "Commence avec la machine ou un élastique d'assistance."
+      }
+    ],
+    "autres": [
+      "maison",
+      "perte",
+      "hiit"
+    ],
+    "meta": "Musculation, 12 semaines",
+    "filtre": "musculation",
+    "resume": "Douze semaines en salle pour gagner en force et en volume, avec une technique propre."
+  },
+  {
+    "slug": "maison",
+    "image": "programme-maison.jpg",
+    "categorie": "Musculation",
+    "titre": "Muscu à la maison",
+    "accroche": "Deux haltères, un tapis et ton salon. Tout ce qu'il faut pour se muscler sans abonnement.",
+    "infos": [
+      {
+        "label": "Durée",
+        "valeur": "6 semaines"
+      },
+      {
+        "label": "Niveau",
+        "valeur": "Débutant"
+      },
+      {
+        "label": "Séances",
+        "valeur": "3 par semaine"
+      },
+      {
+        "label": "Par séance",
+        "valeur": "40 min"
+      }
+    ],
+    "pourQui": {
+      "texte": "Tu ne veux pas ou ne peux pas aller en salle. Tu cherches une routine simple et efficace à faire chez toi, trois fois par semaine.",
+      "objectifs": [
+        "Te muscler sans aller en salle",
+        "Améliorer ta posture et ton gainage",
+        "Construire une routine facile à tenir"
+      ],
+      "coach": "Karim Idrissi"
+    },
+    "semaine": [
+      {
+        "jour": "Lundi",
+        "seance": "Haut du corps",
+        "duree": "40 min",
+        "id": "s1"
+      },
+      {
+        "jour": "Mardi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Mercredi",
+        "seance": "Bas du corps",
+        "duree": "40 min",
+        "id": "s2"
+      },
+      {
+        "jour": "Jeudi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Vendredi",
+        "seance": "Corps complet",
+        "duree": "40 min",
+        "id": "s3"
+      },
+      {
+        "jour": "Samedi",
+        "seance": "Étirements 15 min",
+        "repos": true
+      },
+      {
+        "jour": "Dimanche",
+        "seance": "Repos",
+        "repos": true
+      }
+    ],
+    "seances": [
+      {
+        "id": "s1",
+        "jour": "Lundi, 40 min",
+        "titre": "Haut du corps",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de rotations d'épaules et de pompes contre un mur."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Pompes",
+                "4",
+                "8 à 12",
+                "1 min"
+              ],
+              [
+                "Rowing un bras haltère",
+                "4",
+                "12 par bras",
+                "1 min"
+              ],
+              [
+                "Développé épaules haltères",
+                "3",
+                "12",
+                "1 min"
+              ],
+              [
+                "Curl haltères",
+                "3",
+                "12",
+                "45 s"
+              ],
+              [
+                "Dips sur une chaise",
+                "3",
+                "10",
+                "45 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "On alterne un exercice de poussée et un exercice de tirage pour que les muscles de devant et de derrière restent équilibrés."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des épaules et des bras, 30 secondes chacun."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "jour": "Mercredi, 40 min",
+        "titre": "Bas du corps",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de squats lents et de cercles de hanches."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squat goblet avec haltère",
+                "4",
+                "12",
+                "1 min"
+              ],
+              [
+                "Fentes arrière",
+                "3",
+                "10 par jambe",
+                "1 min"
+              ],
+              [
+                "Pont fessier une jambe",
+                "3",
+                "12 par jambe",
+                "45 s"
+              ],
+              [
+                "Soulevé de terre haltères",
+                "3",
+                "12",
+                "1 min"
+              ],
+              [
+                "Mollets sur une marche",
+                "3",
+                "20",
+                "45 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Avec des jambes et des fessiers forts, tu montes les escaliers, tu portes et tu cours plus facilement."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des cuisses, des fessiers et des mollets."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "jour": "Vendredi, 40 min",
+        "titre": "Corps complet",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de jumping jacks doux et de mobilité."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squat et développé haltères",
+                "4",
+                "10",
+                "1 min"
+              ],
+              [
+                "Pompes",
+                "3",
+                "10",
+                "1 min"
+              ],
+              [
+                "Rowing deux bras",
+                "3",
+                "12",
+                "1 min"
+              ],
+              [
+                "Planche",
+                "3",
+                "40 secondes",
+                "45 s"
+              ],
+              [
+                "Superman au sol",
+                "3",
+                "12",
+                "45 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Une séance qui fait travailler tout le corps en même temps, pour finir la semaine en beauté."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Posture de l'enfant, puis respiration lente pendant 2 minutes."
+          }
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "titre": "Semaines 1 et 2",
+        "texte": "Tu apprends les mouvements avec des haltères légers."
+      },
+      {
+        "titre": "Semaines 3 et 4",
+        "texte": "Tu ajoutes une série à chaque exercice."
+      },
+      {
+        "titre": "Semaines 5 et 6",
+        "texte": "Tu ralentis la descente de chaque mouvement pour rendre l'effort plus intense."
+      }
+    ],
+    "conseilsTitre": "Les conseils de Karim",
+    "conseils": [
+      "Des haltères réglables de 2 à 10 kg suffisent pour tout le programme.",
+      "Entraîne-toi toujours au même moment de la journée.",
+      "Pousse les meubles pour avoir assez de place.",
+      "Si un exercice est trop facile, ralentis-le."
+    ],
+    "faq": [
+      {
+        "question": "Je n'ai pas d'haltères.",
+        "reponse": "Des bouteilles d'eau ou un sac à dos chargé de livres font l'affaire au début."
+      },
+      {
+        "question": "Est-ce aussi efficace qu'en salle ?",
+        "reponse": "Pour débuter, oui. Tu progresses très bien pendant plusieurs mois."
+      },
+      {
+        "question": "Combien de temps entre deux séances ?",
+        "reponse": "Au moins un jour de repos, comme dans le planning."
+      }
+    ],
+    "autres": [
+      "muscle",
+      "hiit",
+      "forme"
+    ],
+    "meta": "Musculation, 6 semaines",
+    "filtre": "musculation",
+    "resume": "Deux haltères, un tapis et ton salon. Tout ce qu'il faut pour se muscler sans abonnement."
+  },
+  {
+    "slug": "forme",
+    "image": "programme-forme.jpg",
+    "categorie": "Yoga",
+    "titre": "Remise en forme douce",
+    "accroche": "Reprendre le sport sans se faire mal. Six semaines pour retrouver de l'énergie et de la souplesse.",
+    "infos": [
+      {
+        "label": "Durée",
+        "valeur": "6 semaines"
+      },
+      {
+        "label": "Niveau",
+        "valeur": "Débutant"
+      },
+      {
+        "label": "Séances",
+        "valeur": "3 par semaine"
+      },
+      {
+        "label": "Par séance",
+        "valeur": "30 min"
+      }
+    ],
+    "pourQui": {
+      "texte": "Tu n'as pas fait de sport depuis longtemps, ou tu reprends après une pause. Tu veux te remettre en mouvement en douceur, sans pression.",
+      "objectifs": [
+        "Reprendre une activité physique régulière",
+        "Gagner en souplesse et en mobilité",
+        "Réduire le stress et mieux dormir"
+      ],
+      "coach": "Léa Martin"
+    },
+    "semaine": [
+      {
+        "jour": "Lundi",
+        "seance": "Yoga doux et respiration",
+        "duree": "30 min",
+        "id": "s1"
+      },
+      {
+        "jour": "Mardi",
+        "seance": "Marche 30 min",
+        "repos": true
+      },
+      {
+        "jour": "Mercredi",
+        "seance": "Mobilité et renforcement léger",
+        "duree": "30 min",
+        "id": "s2"
+      },
+      {
+        "jour": "Jeudi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Vendredi",
+        "seance": "Yoga et étirements",
+        "duree": "30 min",
+        "id": "s3"
+      },
+      {
+        "jour": "Samedi",
+        "seance": "Marche 30 min",
+        "repos": true
+      },
+      {
+        "jour": "Dimanche",
+        "seance": "Repos",
+        "repos": true
+      }
+    ],
+    "seances": [
+      {
+        "id": "s1",
+        "jour": "Lundi, 30 min",
+        "titre": "Yoga doux et respiration",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "3 minutes assis, à respirer lentement par le nez."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Chat et vache",
+                "1",
+                "10 respirations",
+                "Aucun"
+              ],
+              [
+                "Chien tête en bas, genoux pliés",
+                "3",
+                "5 respirations",
+                "Posture de l'enfant"
+              ],
+              [
+                "Guerrier 1",
+                "2 par côté",
+                "5 respirations",
+                "Aucun"
+              ],
+              [
+                "Torsion assise",
+                "1 par côté",
+                "8 respirations",
+                "Aucun"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Synchroniser les mouvements et la respiration détend le corps et l'esprit. C'est la base de tout le programme."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Allongé sur le dos, les yeux fermés, pendant 3 minutes."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "jour": "Mercredi, 30 min",
+        "titre": "Mobilité et renforcement léger",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "Cercles de cou, d'épaules, de hanches et de chevilles."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Squat sur une chaise",
+                "3",
+                "10",
+                "45 s"
+              ],
+              [
+                "Pont fessier",
+                "3",
+                "12",
+                "45 s"
+              ],
+              [
+                "Pompes contre un mur",
+                "3",
+                "10",
+                "45 s"
+              ],
+              [
+                "Bird dog",
+                "3",
+                "8 par côté",
+                "45 s"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Des muscles un peu plus forts protègent tes articulations et rendent les gestes du quotidien plus faciles."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Étirement des jambes et du dos au sol."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "jour": "Vendredi, 30 min",
+        "titre": "Yoga et étirements",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "Salutation au soleil très lente, 2 fois."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Fente basse",
+                "2 par côté",
+                "6 respirations",
+                "Aucun"
+              ],
+              [
+                "Pince assise",
+                "2",
+                "8 respirations",
+                "Aucun"
+              ],
+              [
+                "Papillon",
+                "2",
+                "8 respirations",
+                "Aucun"
+              ],
+              [
+                "Jambes contre le mur",
+                "1",
+                "3 minutes",
+                "Aucun"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Garder les postures plusieurs respirations permet aux muscles de se relâcher en profondeur. La souplesse vient avec la régularité."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Respiration lente, une main sur le ventre, pendant 2 minutes."
+          }
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "titre": "Semaines 1 et 2",
+        "texte": "Tu découvres les postures, sans chercher à aller loin."
+      },
+      {
+        "titre": "Semaines 3 et 4",
+        "texte": "Tu gardes chaque posture une respiration de plus."
+      },
+      {
+        "titre": "Semaines 5 et 6",
+        "texte": "Tu enchaînes les postures de façon plus fluide et plus longue."
+      }
+    ],
+    "conseilsTitre": "Les conseils de Léa",
+    "conseils": [
+      "Ne force jamais : un étirement doit tirer, pas faire mal.",
+      "Garde un coussin ou une serviette roulée près de toi.",
+      "Les séances du soir aident à mieux dormir.",
+      "La régularité compte plus que l'intensité."
+    ],
+    "faq": [
+      {
+        "question": "Je ne suis pas souple du tout.",
+        "reponse": "C'est justement pour toi. Chaque posture a une version simplifiée."
+      },
+      {
+        "question": "Ai-je besoin d'un tapis ?",
+        "reponse": "C'est plus confortable, mais une serviette sur un tapis de sol suffit."
+      },
+      {
+        "question": "J'ai mal au dos, est-ce adapté ?",
+        "reponse": "Demande d'abord l'avis de ton médecin, puis préviens ta coach."
+      }
+    ],
+    "autres": [
+      "yoga",
+      "perte",
+      "maison"
+    ],
+    "meta": "Yoga, 6 semaines",
+    "filtre": "yoga",
+    "resume": "Reprendre le sport sans se faire mal. Six semaines pour retrouver de l'énergie et de la souplesse."
+  },
+  {
+    "slug": "yoga",
+    "image": "programme-yoga.jpg",
+    "categorie": "Yoga",
+    "titre": "Yoga et respiration",
+    "accroche": "Respirer mieux, récupérer plus vite, retrouver ton calme. Quatre semaines pour prendre soin de toi.",
+    "infos": [
+      {
+        "label": "Durée",
+        "valeur": "4 semaines"
+      },
+      {
+        "label": "Niveau",
+        "valeur": "Tous niveaux"
+      },
+      {
+        "label": "Séances",
+        "valeur": "4 par semaine"
+      },
+      {
+        "label": "Par séance",
+        "valeur": "30 min"
+      }
+    ],
+    "pourQui": {
+      "texte": "Tu te sens stressé, tu dors mal, ou tu veux mieux récupérer après tes entraînements. Ce programme se suit seul ou en complément d'un autre.",
+      "objectifs": [
+        "Mieux gérer le stress au quotidien",
+        "Récupérer plus vite après l'effort",
+        "Améliorer ta souplesse et ton équilibre"
+      ],
+      "coach": "Léa Martin"
+    },
+    "semaine": [
+      {
+        "jour": "Lundi",
+        "seance": "Yoga du matin",
+        "duree": "20 min",
+        "id": "s1"
+      },
+      {
+        "jour": "Mardi",
+        "seance": "Respiration et méditation",
+        "duree": "15 min",
+        "id": "s2"
+      },
+      {
+        "jour": "Mercredi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Jeudi",
+        "seance": "Yoga de récupération",
+        "duree": "30 min",
+        "id": "s3"
+      },
+      {
+        "jour": "Vendredi",
+        "seance": "Repos",
+        "repos": true
+      },
+      {
+        "jour": "Samedi",
+        "seance": "Séance longue",
+        "duree": "45 min",
+        "id": "s4"
+      },
+      {
+        "jour": "Dimanche",
+        "seance": "Méditation 10 min",
+        "repos": true
+      }
+    ],
+    "seances": [
+      {
+        "id": "s1",
+        "jour": "Lundi, 20 min",
+        "titre": "Yoga du matin",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "Assis, 10 respirations lentes en gonflant le ventre."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Salutation au soleil",
+                "3",
+                "Une respiration par mouvement",
+                "Aucun"
+              ],
+              [
+                "Guerrier 2",
+                "1 par côté",
+                "6 respirations",
+                "Aucun"
+              ],
+              [
+                "Arbre",
+                "1 par côté",
+                "6 respirations",
+                "Aucun"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Une courte séance au réveil réveille le corps en douceur et met de bonne humeur pour la journée."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Debout, les yeux fermés, 5 respirations profondes."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "jour": "Mardi, 15 min",
+        "titre": "Respiration et méditation",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "Assis confortablement, le dos droit."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Respiration carrée",
+                "6 tours",
+                "4 s inspire, 4 s bloque, 4 s expire, 4 s bloque",
+                "Aucun"
+              ],
+              [
+                "Respiration alternée",
+                "5 minutes",
+                "Une narine après l'autre",
+                "Aucun"
+              ],
+              [
+                "Méditation guidée",
+                "1",
+                "5 minutes",
+                "Aucun"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Ralentir ta respiration envoie un signal de calme à tout ton corps. C'est l'outil anti-stress le plus simple qui existe."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Rester assis une minute en silence avant de te lever."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "jour": "Jeudi, 30 min",
+        "titre": "Yoga de récupération",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "Allongé, ramène les genoux contre la poitrine pendant 1 minute."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Posture de l'enfant",
+                "1",
+                "1 minute",
+                "Aucun"
+              ],
+              [
+                "Pigeon",
+                "1 par côté",
+                "8 respirations",
+                "Aucun"
+              ],
+              [
+                "Torsion allongée",
+                "1 par côté",
+                "8 respirations",
+                "Aucun"
+              ],
+              [
+                "Jambes contre le mur",
+                "1",
+                "4 minutes",
+                "Aucun"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "Des postures longues et passives qui détendent les muscles fatigués par le sport ou par une journée assise."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Relaxation complète allongé, 3 minutes."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "jour": "Samedi, 45 min",
+        "titre": "Séance longue",
+        "blocs": [
+          {
+            "type": "etape",
+            "titre": "Échauffement",
+            "texte": "5 minutes de mobilité articulaire."
+          },
+          {
+            "type": "tableau",
+            "entetes": [
+              "Exercice",
+              "Séries",
+              "Répétitions",
+              "Repos"
+            ],
+            "lignes": [
+              [
+                "Salutation au soleil",
+                "5",
+                "Fluide",
+                "Aucun"
+              ],
+              [
+                "Enchaînement des guerriers",
+                "2 par côté",
+                "5 respirations par posture",
+                "Aucun"
+              ],
+              [
+                "Équilibre sur une jambe",
+                "2 par côté",
+                "30 secondes",
+                "Aucun"
+              ],
+              [
+                "Étirements au sol",
+                "1",
+                "10 minutes",
+                "Aucun"
+              ]
+            ]
+          },
+          {
+            "type": "pourquoi",
+            "titre": "Pourquoi cette séance",
+            "texte": "La séance du week-end, plus complète, pour relier tout ce que tu as travaillé pendant la semaine."
+          },
+          {
+            "type": "etape",
+            "titre": "Retour au calme",
+            "texte": "Méditation allongée de 5 minutes."
+          }
+        ]
+      }
+    ],
+    "phases": [
+      {
+        "titre": "Semaine 1",
+        "texte": "Tu apprends les bases de la respiration et des postures."
+      },
+      {
+        "titre": "Semaines 2 et 3",
+        "texte": "Les postures durent plus longtemps et la méditation passe à 8 minutes."
+      },
+      {
+        "titre": "Semaine 4",
+        "texte": "Tu enchaînes les séances sans guide, à ton rythme."
+      }
+    ],
+    "conseilsTitre": "Les conseils de Léa",
+    "conseils": [
+      "Pratique dans un endroit calme, téléphone en mode silencieux.",
+      "Évite de manger juste avant une séance.",
+      "Respire toujours par le nez, sauf indication contraire.",
+      "Cinq minutes par jour valent mieux qu'une heure par semaine."
+    ],
+    "faq": [
+      {
+        "question": "Je n'arrive pas à faire le vide dans ma tête.",
+        "reponse": "C'est normal. Ramène simplement ton attention sur ta respiration."
+      },
+      {
+        "question": "Puis-je le combiner avec un autre programme ?",
+        "reponse": "Oui, c'est même conseillé pour mieux récupérer."
+      },
+      {
+        "question": "Quel est le meilleur moment ?",
+        "reponse": "Le matin pour l'énergie, le soir pour la détente."
+      }
+    ],
+    "autres": [
+      "forme",
+      "hiit",
+      "muscle"
+    ],
+    "meta": "Yoga, 4 semaines",
+    "filtre": "yoga",
+    "resume": "Respirer mieux, récupérer plus vite, retrouver ton calme. Quatre semaines pour prendre soin de toi."
+  }
+]

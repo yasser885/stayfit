@@ -1,0 +1,16 @@
+{
+  "name": "stayfit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StayFit – coaching sportif en ligne (React / Next.js)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
